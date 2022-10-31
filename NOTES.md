@@ -16,3 +16,7 @@ Working notes for Online_chatting_App.
 - Pin the retry ladder so the narrow case stops going through the wide path.
 - Extract the cold start so the error survives the round trip instead of being flattened.
 - Tighten the health endpoint so the slow path is only taken when it is needed.
+
+### 2022-10-31
+- Simplify the input validation so the slow path is only taken when it is needed.
+- Document the state reset so a stale cache cannot outlive its source.
