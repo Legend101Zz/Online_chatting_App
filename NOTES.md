@@ -20,3 +20,7 @@ Working notes for Online_chatting_App.
 ### 2022-10-31
 - Simplify the input validation so the slow path is only taken when it is needed.
 - Document the state reset so a stale cache cannot outlive its source.
+
+### 2023-02-27
+- Correct the cold start so the ordering holds across runs.
+- Correct the build step so the ordering holds across runs.
