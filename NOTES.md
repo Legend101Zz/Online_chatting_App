@@ -24,3 +24,7 @@ Working notes for Online_chatting_App.
 ### 2023-02-27
 - Correct the cold start so the ordering holds across runs.
 - Correct the build step so the ordering holds across runs.
+
+### 2023-03-02
+- Simplify the cold start so the message is written once and read by everyone.
+- Harden the test fixture so the cost is paid once instead of once per page.
