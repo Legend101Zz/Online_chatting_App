@@ -28,3 +28,6 @@ Working notes for Online_chatting_App.
 ### 2023-03-02
 - Simplify the cold start so the message is written once and read by everyone.
 - Harden the test fixture so the cost is paid once instead of once per page.
+
+### 2024-07-26
+- Unify the cold start so the same input no longer produces two different results.
