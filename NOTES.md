@@ -31,3 +31,6 @@ Working notes for Online_chatting_App.
 
 ### 2024-07-26
 - Unify the cold start so the same input no longer produces two different results.
+
+### 2024-08-01
+- Fix the retry ladder so the error survives the round trip instead of being flattened.
