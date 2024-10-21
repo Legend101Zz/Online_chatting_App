@@ -34,3 +34,6 @@ Working notes for Online_chatting_App.
 
 ### 2024-08-01
 - Fix the retry ladder so the error survives the round trip instead of being flattened.
+
+### 2024-10-21
+- Document the request handler so the narrow case stops going through the wide path.
