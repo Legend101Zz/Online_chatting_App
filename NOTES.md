@@ -37,3 +37,7 @@ Working notes for Online_chatting_App.
 
 ### 2024-10-21
 - Document the request handler so the narrow case stops going through the wide path.
+
+### 2024-10-25
+- Tighten the request handler so the error survives the round trip instead of being flattened.
+- Rewrite the log line so the ordering holds across runs.
