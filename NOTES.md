@@ -41,3 +41,8 @@ Working notes for Online_chatting_App.
 ### 2024-10-25
 - Tighten the request handler so the error survives the round trip instead of being flattened.
 - Rewrite the log line so the ordering holds across runs.
+
+### 2025-02-13
+- Hoist the state reset so the retry stops at the first success.
+- Unify the retry ladder so the slow path is only taken when it is needed.
+- Pin the input validation so the old behaviour stays reachable behind the same flag.
