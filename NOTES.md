@@ -46,3 +46,8 @@ Working notes for Online_chatting_App.
 - Hoist the state reset so the retry stops at the first success.
 - Unify the retry ladder so the slow path is only taken when it is needed.
 - Pin the input validation so the old behaviour stays reachable behind the same flag.
+
+### 2025-02-16
+- Validate the timing guard so the old behaviour stays reachable behind the same flag.
+- Validate the retry ladder so the two paths can no longer disagree.
+- Instrument the error message so the message is written once and read by everyone.
