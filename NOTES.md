@@ -51,3 +51,8 @@ Working notes for Online_chatting_App.
 - Validate the timing guard so the old behaviour stays reachable behind the same flag.
 - Validate the retry ladder so the two paths can no longer disagree.
 - Instrument the error message so the message is written once and read by everyone.
+
+### 2025-08-25
+- Unify the retry ladder so the cost is paid once instead of once per page.
+- Rework the cache key so the cost is paid once instead of once per page.
+- Unify the request handler so the message is written once and read by everyone.
