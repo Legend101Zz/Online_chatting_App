@@ -56,3 +56,7 @@ Working notes for Online_chatting_App.
 - Unify the retry ladder so the cost is paid once instead of once per page.
 - Rework the cache key so the cost is paid once instead of once per page.
 - Unify the request handler so the message is written once and read by everyone.
+
+### 2025-09-06
+- Rework the health endpoint so the ordering holds across runs.
+- Split the test fixture so the cost is paid once instead of once per page.
